@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+body {
+  background: #0c2025;
+}
+
+body.cartflow-light {
+  background: #f5fbfb;
+  color: #172024;
+}
+
+body.cartflow-light [class*="from-[#141414]"][class*="to-[#0c2025]"] {
+  background-image: linear-gradient(to left, #f8ffff, #dff3f4) !important;
+}
+
+body.cartflow-light [class*="bg-[#ffffff0a]"],
+body.cartflow-light [class*="bg-[#ffffff0b]"],
+body.cartflow-light [class*="bg-[#00000025]"],
+body.cartflow-light [class*="bg-[#3336397c]"],
+body.cartflow-light [class*="bg-[#51808048]"],
+body.cartflow-light [class*="bg-slate-600"] {
+  background-color: rgba(255, 255, 255, 0.82) !important;
+  border-color: rgba(38, 92, 96, 0.28) !important;
+}
+
+body.cartflow-light [class*="text-[white]"],
+body.cartflow-light .text-white {
+  color: #172024 !important;
+}
+
+body.cartflow-light [class*="text-[#f3f9fc]"],
+body.cartflow-light [class*="text-[#f8fafa]"],
+body.cartflow-light [class*="text-[#aaf5fa]"],
+body.cartflow-light [class*="text-[#aaf4e7]"] {
+  color: #16383d !important;
+}
+
+body.cartflow-light input,
+body.cartflow-light select {
+  color: #172024 !important;
+}
+
+body.cartflow-light input::placeholder {
+  color: #476367 !important;
+}
+
+body.cartflow-light [class*="bg-[#111827]"],
+body.cartflow-light [class*="bg-[#080808]"],
+body.cartflow-light [class*="bg-[#000000c9]"],
+body.cartflow-light [class*="bg-[#191818]"] {
+  background-color: #f8ffff !important;
+  color: #172024 !important;
+  border: 1px solid rgba(38, 92, 96, 0.18);
+}
